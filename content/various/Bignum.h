@@ -106,7 +106,6 @@ struct Digits : vector<ll> {
         return res;
     }
 };
-
 struct Bignum {
     Digits d;
     bool neg;
